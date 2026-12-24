@@ -1,178 +1,195 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Cardoso</title>
+  <meta name="description" content="Victor Cardoso, de São Paulo: UseManu, a IA que cozinha com você, Pikles, pedidos de WhatsApp organizados, e uma prateleira de projetos.">
+  <link rel="canonical" href="https://victorcardoso.dev.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://victorcardoso.dev.br/">
+  <meta property="og:title" content="Victor Cardoso">
+  <meta property="og:description" content="Apenas um aficionado por Engenharia, Software e IA de São Paulo.">
+  <meta property="og:image" content="https://victorcardoso.dev.br/img/capa.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101116" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="img/me-px.png" sizes="32x32">
+  <link rel="preload" href="fonts/national-park.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="retrato.js" defer></script>
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#usemanu">Pular para os projetos</a>
 
-        <title>Victor Cardoso</title>
-        <link href="/img/me-px.png" rel="icon" sizes="32x32">
+  <header class="topo faixa">
+    <a class="eu" href="#inicio" aria-label="Voltar ao início"><img src="img/me-px.png" width="40" height="44" alt=""></a>
+    <nav aria-label="Seções">
+      <a href="#usemanu">UseManu</a>
+      <a href="#pikles">Pikles</a>
+      <a href="#prateleira"><span aria-hidden="true">&lt;</span>Prateleira<span aria-hidden="true">&gt;</span></a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
 
-        <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-        <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'> -->
-        <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="css/style.css">
-        <script src="index.js" async></script>
-    </head>
+  <main>
+    <section class="inicio faixa" id="inicio">
+      <div class="nome">
+        <h1>Victor Cardoso</h1>
+        <p>Apenas um aficionado por <strong>Engenharia, Software e IA</strong> de São Paulo</p>
+      </div>
 
-    <body>
-        <header class="nav-tile">
-            <h1 hidden class="nav-title hidden"><a href="index.html">Victor Cardoso</a></h1>
-            <img class="nav-image" src="img/me-px2.png" width="50">
-            <nav class="nav-cp">
-                <ul class="nav-ul">
-                    <li><a class="nav-button" href="#">[Início]</a></li>
-                    <li><a class="nav-button" href="#prateleira"><span>&lt</span>Prateleira<span>&gt</span></a></li>
-                </ul>
-				<svg class="nav-mobile" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
-					<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
-				</svg>
-            </nav>
-        </header>
+      <div class="quadro">
+        <canvas id="retrato" role="img" aria-label="Retrato do Victor feito de milhares de riscos de caneta azul, vermelha, verde e preta">
+        </canvas>
+        <noscript><img src="img/retrato.webp" width="560" height="856" alt="Retrato do Victor feito de riscos de caneta"></noscript>
+      </div>
 
-        <div id="intro" class="intro intro-image" style="background-image: url(img/me-gif.gif);">
-            <div class="overlay-intro"></div>
-            <div class="intro-content">
-                <div class="intro-box">
-                    <h1 class="intro-title">Victor Cardoso</h1>
-                    <p class="intro-subtitle">Apenas um aficionado por <span class="intro-highlight">Engenharia, Software e IA</span> de São Paulo</p>
-                    <div class="intro-social-media">
-                        <a href="https://www.linkedin.com/in/v6cardoso" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
-                                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-                            </svg>
-                        </a>
-                        <a href="https://github.com/V6Cardoso" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-                            </svg>
-                        </a>
-                        <a href="https://www.youtube.com/@V6Cardoso" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
-                                <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z"/>
-                            </svg>
-                        </a>
-                        <a href="mailto:v6cardoso@outlook.com">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
-                                <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
+      <fieldset class="caneta">
+        <legend>Este retrato é desenhado agora, risco por risco, e nunca sai igual. Troque a cor da caneta<span class="so-mouse"> ou rabisque por cima</span>.</legend>
+        <div class="corpo">
+          <label style="--c:var(--caneta-azul)"><input type="radio" name="caneta" value="azul"><span>Azul</span></label>
+          <label style="--c:var(--caneta-vermelha)"><input type="radio" name="caneta" value="vermelha"><span>Vermelha</span></label>
+          <label style="--c:var(--caneta-verde)"><input type="radio" name="caneta" value="verde"><span>Verde</span></label>
+          <label style="--c:var(--caneta-preta)"><input type="radio" name="caneta" value="preta"><span>Preta</span></label>
+          <label class="todas"><input type="radio" name="caneta" value="quatro" checked><span>As quatro</span></label>
         </div>
+      </fieldset>
+    </section>
 
-		<section id="prateleira" style="padding-top: 50px;">
-			<div class="project-section hiddenOnce">
-				<h2 class="project-container-title">Prateleira</h2>
-				<div class="project-container">
-					<div class="project-card">
-						<div class="project-img-container">
-							<a href="https://pi.victorcardoso.dev.br" target="_blank"><img class="project-img" src="img/pi-monte-carlo.png"></a>
-						</div>
-						<div class="project-title">
-							<h2>PI Monte Carlo <a href="https://github.com/V6Cardoso/PI-Monte-Carlo-Integration" target="_blank">
-									<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" class="bi bi-github" viewBox="0 0 16 16">
-										<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-									</svg>
-								</a>
-							</h2>
-						</div>
-						<div class="project-desc">
-							<p>Veja o computador calcular o valor aproximado de π utilizando o método de Monte Carlo.
-							</p>
-						</div>
-					</div>
+    <section class="projeto manu faixa riscada" id="usemanu">
+      <div class="texto">
+        <h2>UseManu</h2>
+        <p class="frase">A IA que cozinha com você.</p>
+        <p>A Manu fala cada passo da receita, acompanha pela câmera do celular ou dos óculos Ray-Ban Meta e responde sem você largar a colher.</p>
+        <p>O app para Android está em teste, em português. A versão para iPhone vem depois. Para a indústria, existe a <a href="https://usemanu.ai/enterprise/">Manu para empresas</a>, que aprende a tarefa com quem sabe e ensina quem está chegando.</p>
+        <p><a class="botao" href="https://usemanu.ai/">Conhecer a Manu</a></p>
+      </div>
+      <figure class="cena">
+        <svg class="oculos" viewBox="22 38 64 35" role="img" aria-label="Pelas lentes dos óculos da Manu, uma tigela com dois ovos e um garfo na bancada">
+          <defs>
+            <path id="lente" d="M28,44H45.5C47.5,48 48.5,51.5 48.5,55C48.5,62.5 44.5,67 38,67C31.5,67 28,62.5 28,55Z"/>
+            <clipPath id="lentes"><use href="#lente"/><use href="#lente" transform="translate(108 0) scale(-1 1)"/></clipPath>
+          </defs>
+          <g clip-path="url(#lentes)">
+            <path class="bancada" d="M22 38H86V73H22z"/>
+            <path class="tampo" d="M22 61.5H86V73H22z"/>
+            <path class="tigela" d="M29.6 53.6H47.2C47 60 43.6 64 38.4 64S29.8 60 29.6 53.6z"/>
+            <ellipse class="dentro" cx="38.4" cy="53.6" rx="8.8" ry="2.5"/>
+            <ellipse class="clara" cx="38" cy="53.8" rx="6.8" ry="1.7"/>
+            <ellipse class="gema" cx="35.9" cy="53.5" rx="1.8" ry="1"/><ellipse class="gema" cx="40.2" cy="54" rx="1.8" ry="1"/>
+            <path class="ovo" d="M66.5 52.5c2.9 0 4.9 3.7 4.9 6.6s-2 4.7-4.9 4.7-4.9-1.800-4.9-4.700 2-6.600 4.900-6.600z"/>
+            <path class="racha" d="M66.300 63.800l-1.200-1.500 1.700-.9-.9-1.500 1.500-.8"/>
+            <path class="garfo" d="M76 46.500v4.200c0 1 .6 1.700 1.500 1.700s1.500-.7 1.500-1.700v-4.200M77.500 46.500v17"/>
+          </g>
+          <use class="aro" href="#lente"/><use class="aro" href="#lente" transform="translate(108 0) scale(-1 1)"/>
+          <path class="aro" d="M45.5,44L54,53L62.5,44"/>
+        </svg>
+        <figcaption class="conversa">
+          <p class="fala ela"><b>Manu</b> Quebre dois ovos na tigela.</p>
+          <p class="fala voce"><b>Você</b> Tem algum jeito de não cair casca?</p>
+          <p class="fala ela"><b>Manu</b> Quebre em uma superfície plana, não na borda da tigela.</p>
+        </figcaption>
+      </figure>
+    </section>
 
-					<div class="project-card">
-						<div class="project-img-container">
-							<!-- <a href="https://v6cardoso.pythonanywhere.com/" target="_blank"><img class="project-img" src="img/project-rpg.png"></a> -->
-						</div>
-						<div class="project-title">
-							<h2>RPG <a href="https://github.com/V6Cardoso/RPG" target="_blank">
-									<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" class="bi bi-github" viewBox="0 0 16 16">
-										<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-									</svg>
-								</a>
-							</h2>
-						</div>
-						<div class="project-desc">
-							<p>Website inspirador para jogos de RPG que converte voz em texto e extrai informações de lugares
-								utilizando processamento de linguagem natural com o framework Spacy para pesquisar imagens usando a API do Google (Precisão do website hosteado é consideravelmente baixa por estar carregado a versão da pipeline
-								em pt-br sem vetores do Spacy, para melhor acuracidade clonar repositório na máquina)
-							</p>
-							<p>coautores: <a href="https://github.com/Jvitor382" target="_blank">Jvitor382</a> <a href="https://github.com/Sanchezgx1" target="_blank">Sanchezgx1</a></p>
-						</div>
-					</div>
-	
-					<div class="project-card">
-						<div class="project-img-container">
-							<iframe class="project-img" src="https://www.youtube.com/embed/sq9StqkzGeo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-						</div>
-						<div class="project-title">
-							<h2>Tetris</h2>
-						</div>
-						<div class="project-desc">
-							<p>Jogo desenvolvido na linguagem C# em uma das primeiras matérias de algoritmos da faculdade, 
-								o vídeo não é sobre minhas habilidades em encaixar os tetrominos 🤣
-							</p>
-						</div>
-					</div>
-	
-					<div class="project-card">
-						<div class="project-img-container">
-							<iframe class="project-img" src="https://www.youtube.com/embed/uFUfIeH8pYc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-						</div>
-						<div class="project-title">
-							<h2>Jogo da cobrinha</h2>
-						</div>
-						<div class="project-desc">
-							<p>Jogo desenvolvido na linguagem C# em uma das primeiras matérias de algoritmos da faculdade
-							</p>
-						</div>
-					</div>
-					
-					<div class="project-card">
-						<div class="project-img-container">
-							<iframe class="project-img" src="https://www.youtube.com/embed/_md39VMoYPI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-						</div>
-						<div class="project-title">
-							<h2>Campo minado</h2>
-						</div>
-						<div class="project-desc">
-							<p>Jogo desenvolvido na linguagem C# em uma das primeiras matérias de algoritmos da faculdade
-							</p>
-						</div>
-					</div>
+    <section class="projeto pikles faixa riscada" id="pikles">
+      <div class="texto">
+        <h2>Pikles</h2>
+        <p class="frase">O pedido chega no WhatsApp. O robô monta a lista, e a equipe confere.</p>
+        <p>Na Pikles a gente faz o Pedido Inteligente. Ele lê texto, áudio, foto, PDF e planilha, acha os produtos no catálogo e leva o pedido do vendedor até o ERP.</p>
+        <p>Quando fica em dúvida, ele não chuta: pergunta para uma pessoa.</p>
+        <p><a class="botao" href="mailto:v6cardoso@outlook.com?subject=Pikles">Falar sobre a Pikles</a></p>
+      </div>
+      <div class="cena pedido" id="pedido">
+        <div class="mensagem">
+          <p>Bom dia! Manda <mark>4 cx de molho de tomate</mark>, <mark>10 kg de mussarela</mark> e <mark>2 baldes de picles</mark>, por favor</p>
+        </div>
+        <div class="folha">
+          <ol class="etapas" aria-label="Etapas do pedido">
+            <li aria-current="step">Vendedor</li><li>Logística</li><li>ERP</li><li>Pronto</li>
+          </ol>
+          <ul class="itens">
+            <li><b>4 cx</b> Molho de tomate</li>
+            <li><b>10 kg</b> Mussarela</li>
+            <li class="duvida"><b>2 bd</b> <span>Picles, inteiro ou fatiado?</span></li>
+          </ul>
+          <div class="acao" aria-live="polite">
+            <button type="button" data-picles="Picles inteiro">Inteiro</button>
+            <button type="button" data-picles="Picles fatiado">Fatiado</button>
+          </div>
+        </div>
+        <p class="aviso">Exemplo inventado. Pode mexer.</p>
+      </div>
+    </section>
 
-					<div class="project-card">
-						<div class="project-img-container">
-							<a href="https://youtu.be/dQw4w9WgXcQ" target="_blank"><img class="project-img" src="img/cat-gif.gif"></a>
-						</div>
-						<div class="project-title">
-							<h2>Nota</h2>
-						</div>
-						<div class="project-desc">
-							<p>Assim que possível trarei outros desenvolvimentos para cá, seja por vídeo como os três anteriores 😅
-								ou hospedando na web
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
+    <section class="prateleira faixa riscada" id="prateleira">
+      <h2><span aria-hidden="true">&lt;</span>Prateleira<span aria-hidden="true">&gt;</span></h2>
+      <p class="abre">Projetos de antes, quase todos da faculdade.</p>
 
-        <a hidden href="#" class="top-button hidden">
-			<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" fill="currentColor" class="bi bi-arrow-up-square-fill" viewBox="0 0 16 16">
-            	<path d="M2 16a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2zm6.5-4.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 1 0z"/>
-          	</svg>
-		</a>
+      <ul>
+        <li>
+          <div class="peca"><canvas id="pi" width="360" height="360" aria-hidden="true"></canvas></div>
+          <h3>PI Monte Carlo</h3>
+          <p>Veja o computador calcular o valor aproximado de π utilizando o método de Monte Carlo. Aqui em cima ele está em <output id="valor-pi">3,14</output>.</p>
+          <p class="links"><a href="https://pi.victorcardoso.dev.br">Abrir</a><a href="https://github.com/V6Cardoso/PI-Monte-Carlo-Integration">Código</a></p>
+        </li>
+        <li>
+          <div class="peca">
+            <svg viewBox="0 0 180 180" aria-hidden="true"><path class="cheio" d="M90 14l66 38v76l-66 38-66-38V52z"/><path class="traco" d="M90 14l66 38v76l-66 38-66-38V52zM90 14L50 74h80zM50 74l40 64 40-64M24 52l26 22-26 54 66 10 66-10-26-54 26-22M90 138v28"/><text x="90" y="106">20</text></svg>
+          </div>
+          <h3>RPG</h3>
+          <p>Site inspirador para jogos de RPG. Converte voz em texto, extrai os lugares da narração com processamento de linguagem natural (spaCy) e busca imagens deles com a API do Google.</p>
+          <p>Coautores: <a href="https://github.com/Jvitor382">Jvitor382</a> e <a href="https://github.com/Sanchezgx1">Sanchezgx1</a>.</p>
+          <p class="links"><a href="https://github.com/V6Cardoso/RPG">Código</a></p>
+        </li>
+        <li>
+          <div class="peca">
+            <svg viewBox="0 0 180 180" aria-hidden="true">
+              <g class="cheio"><path d="M0 144h108v36H0zM36 108h36v36H36z"/></g><g class="cheio b"><path d="M108 108h36v72h-36zM144 144h36v36h-36z"/></g><g class="cheio c"><path d="M72 72h36v72H72zM0 108h36v36H0z"/></g>
+              <g class="cheio cai"><path d="M72 0h36v36H72zM108 0h36v36h-36z"/></g>
+              <path class="traco" d="M0 108v72h180v-36h-36v-36h-36V72H72v36zM36 108v72M72 108v72M108 108v72M144 144v36M0 144h144M72 108h36M72 0h72v36H72zM108 0v36"/>
+            </svg>
+          </div>
+          <h3>Tetris</h3>
+          <p>Feito em C# em uma das primeiras matérias de algoritmos da faculdade. O vídeo não é sobre minhas habilidades em encaixar os tetrominos 🤣</p>
+          <p class="links"><a href="https://www.youtube.com/watch?v=sq9StqkzGeo">Ver o vídeo</a></p>
+        </li>
+        <li>
+          <div class="peca">
+            <svg viewBox="0 0 180 180" aria-hidden="true"><path class="cobra" d="M14 166H166V122H50V78H130V34H76"/><circle class="olho" cx="78" cy="29" r="3.500"/><circle class="maca" cx="30" cy="34" r="13"/><path class="traco" d="M30 21c0-6 3-10 8-12"/></svg>
+          </div>
+          <h3>Jogo da cobrinha</h3>
+          <p>Também em C#, da mesma época da faculdade.</p>
+          <p class="links"><a href="https://www.youtube.com/watch?v=uFUfIeH8pYc">Ver o vídeo</a></p>
+        </li>
+        <li>
+          <div class="peca">
+            <svg viewBox="0 0 180 180" id="campo" aria-hidden="true"></svg>
+          </div>
+          <h3>Campo minado</h3>
+          <p>O terceiro da série em C# da faculdade.</p>
+          <p class="links"><a href="https://www.youtube.com/watch?v=_md39VMoYPI">Ver o vídeo</a></p>
+        </li>
+        <li>
+          <div class="peca"><a href="https://youtu.be/dQw4w9WgXcQ" aria-label="Abrir a nota"><img src="img/cat-gif.gif" width="180" height="180" loading="lazy" alt="Gatinho digitando no computador"></a></div>
+          <h3>Nota</h3>
+          <p>“Assim que possível trarei outros desenvolvimentos para cá.” Demorou, mas eles estão logo ali em cima 😅</p>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-		<footer>
-			<div class="container">
-				<p class="copyright">&copy; 2024 <strong>Victor Cardoso</strong></p>
-			</div>
-		</footer>
-        <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script> -->
-    </body>
+  <footer class="contato faixa riscada" id="contato">
+    <div>
+      <h2>Quer trocar uma ideia?</h2>
+      <p class="email"><a href="mailto:v6cardoso@outlook.com">v6cardoso@outlook.com</a></p>
+      <p class="redes"><a href="https://www.linkedin.com/in/v6cardoso">LinkedIn</a><a href="https://github.com/V6Cardoso">GitHub</a><a href="https://www.youtube.com/@V6Cardoso">YouTube</a></p>
+      <p class="fim">© <span id="ano">2026</span> <strong>Victor Cardoso</strong></p>
+    </div>
+    <img src="img/me-px2.png" width="256" height="256" loading="lazy" alt="O Victor em pixel art, sorrindo">
+  </footer>
+</body>
 </html>
