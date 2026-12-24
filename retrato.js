@@ -18,7 +18,10 @@
   });
   original.forEach((v, i) => (original[i] = v * (0.8 + v * 0.75))); // reforça as sombras
 
-  let resto, escala, cor = "quatro", quadro = 0, feitos = 0, risco = null;
+  // A cada visita, o retrato sai com uma das quatro canetas ou com as quatro juntas.
+  const FORMAS = ["azul", "vermelha", "verde", "preta", "quatro"];
+  const cor = FORMAS[Math.floor(Math.random() * FORMAS.length)];
+  let resto, escala, quadro = 0, feitos = 0, risco = null;
   const TOTAL = 104000;
 
   const cores = () => {
@@ -101,38 +104,6 @@
     };
     quadro = requestAnimationFrame(passo);
   }
-
-  document.querySelectorAll('input[name="caneta"]').forEach((botao) =>
-    botao.addEventListener("change", () => {
-      cor = botao.value;
-      desenhar();
-    })
-  );
-
-  // Com mouse ou caneta, o visitante pode rabiscar por cima.
-  let mao = null;
-  tela.addEventListener("pointerdown", (e) => {
-    if (e.pointerType === "touch") return;
-    mao = [e.offsetX, e.offsetY];
-    tela.setPointerCapture(e.pointerId);
-  });
-  tela.addEventListener("pointermove", (e) => {
-    if (!mao) return;
-    const k = tela.width / tela.clientWidth;
-    ctx.save();
-    ctx.globalAlpha = 1;
-    ctx.lineWidth *= 2.4;
-    ctx.strokeStyle = cores()[cor === "quatro" ? "azul" : cor];
-    const parcial = risco; // o risco do retrato que estava aberto recomeça depois
-    if (parcial) { ctx.stroke(); risco = null; }
-    ctx.beginPath();
-    ctx.moveTo(mao[0] * k, mao[1] * k);
-    ctx.lineTo(e.offsetX * k, e.offsetY * k);
-    ctx.stroke();
-    ctx.restore();
-    mao = [e.offsetX, e.offsetY];
-  });
-  ["pointerup", "pointercancel"].forEach((tipo) => tela.addEventListener(tipo, () => (mao = null)));
 
   let largura = 0;
   new ResizeObserver(() => {

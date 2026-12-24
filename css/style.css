@@ -74,7 +74,7 @@ a:hover { text-decoration-thickness: .16em; }
 /* Início */
 .inicio {
   display: grid;
-  grid-template: "nome quadro" 1fr "caneta quadro" auto / minmax(0, 1fr) minmax(0, min(42vw, 520px, 60svh));
+  grid-template: "nome quadro" 1fr / minmax(0, 1fr) minmax(0, min(42vw, 520px, 60svh));
   column-gap: 4vw;
   min-height: calc(100svh - 72px);
   padding-bottom: clamp(90px, 12vw, 150px);
@@ -83,23 +83,11 @@ a:hover { text-decoration-thickness: .16em; }
 h1 { font-size: clamp(3.6rem, 10.4vw, 9.6rem); font-weight: 800; line-height: .86; letter-spacing: -.035em; }
 .nome p { max-width: 24ch; margin-top: 1.1em; font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.35; text-wrap: balance; }
 .quadro { grid-area: quadro; align-self: center; }
-#retrato { width: 100%; aspect-ratio: 140 / 214; cursor: crosshair; }
+#retrato { width: 100%; aspect-ratio: 140 / 214; }
 @media (prefers-color-scheme: dark) {
   .quadro { padding: 14px; background: #fff; transform: rotate(1.2deg); } /* à noite, o papel continua branco */
 }
 
-.caneta { grid-area: caneta; border: 0; max-width: 500px; }
-.caneta legend { max-width: 46ch; padding: 0; margin-bottom: 18px; color: var(--apoio); }
-.so-mouse { display: none; }
-@media (hover: hover) and (pointer: fine) { .so-mouse { display: inline; } }
-.corpo { display: flex; border: 2px solid var(--tinta); border-radius: 26px 8px 8px 26px; overflow: hidden; }
-.corpo label { flex: 1 1 auto; position: relative; cursor: pointer; text-align: center; }
-.corpo label + label { border-left: 2px solid var(--tinta); }
-.corpo input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
-.corpo span { display: block; padding: 11px 8px; font-size: .9375rem; font-weight: 600; box-shadow: inset 0 -7px 0 var(--c, transparent); transition: box-shadow .18s; }
-.corpo .todas span { padding-inline: 14px; }
-.corpo :checked + span { box-shadow: inset 0 -60px 0 var(--c, var(--tinta)); color: var(--papel); }
-.corpo :focus-visible + span { outline: 3px solid var(--tinta); outline-offset: -7px; }
 
 /* Campos de cor com a borda riscada */
 .riscada { position: relative; background: var(--campo); }
@@ -172,10 +160,12 @@ h2 { font-size: clamp(2.9rem, 6.6vw, 5.75rem); font-weight: 800; line-height: .9
 .prateleira { --campo: var(--papel); padding-block: clamp(56px, 7vw, 104px) clamp(150px, 17vw, 250px); }
 .prateleira h2 span { color: var(--caneta-vermelha); }
 .abre { margin-top: .8em; font-size: 1.25rem; }
-.prateleira ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 72px; margin-top: 56px; }
+.prateleira ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: 72px; margin-top: 56px; }
+.prateleira li { grid-column: span 2; }
+.prateleira li:nth-child(n + 4) { grid-column: span 3; }
 .peca { display: flex; align-items: end; height: 212px; border-bottom: 12px solid var(--caneta-vermelha); }
-.peca > *, .peca img { width: 180px; height: 180px; }
-.prateleira li > :not(.peca) { padding-right: clamp(20px, 3vw, 44px); }
+.peca > * { width: 180px; height: 180px; }
+.prateleira li > :not(.peca) { max-width: 26em; padding-right: clamp(20px, 3vw, 44px); }
 h3 { margin-top: 22px; font-size: 1.6rem; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; }
 .prateleira li p { margin-top: .6em; }
 .links { display: flex; gap: 22px; font-weight: 700; }
@@ -202,21 +192,21 @@ output { font-weight: 700; font-variant-numeric: tabular-nums; }
 .contato img { width: clamp(150px, 24vw, 300px); height: auto; image-rendering: pixelated; }
 
 @media (max-width: 860px) {
-  .inicio { grid-template: "nome" auto "quadro" auto "caneta" auto / minmax(0, 1fr); min-height: 0; }
+  .inicio { grid-template: "nome" auto "quadro" auto / minmax(0, 1fr); min-height: 0; }
   .nome { padding-block: 20px 12px; }
   h1 { font-size: clamp(4rem, 21vw, 9rem); }
   .quadro { width: min(100%, 460px); justify-self: center; }
-  .caneta { max-width: none; margin-top: 20px; }
   .projeto, .pikles { grid-template-columns: minmax(0, 1fr); }
   .pikles .texto { order: 0; }
-  .prateleira ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .prateleira li:nth-child(n) { grid-column: span 3; }
+  .prateleira li:last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 560px) {
   .topo nav { gap: 13px; font-size: .9688rem; }
   .topo nav span { display: none; }
-  .corpo span, .corpo .todas span { padding: 11px 5px; font-size: .875rem; }
-  .prateleira ul { grid-template-columns: minmax(0, 1fr); row-gap: 52px; }
+  .prateleira ul { row-gap: 52px; }
+  .prateleira li:nth-child(n) { grid-column: 1 / -1; }
   .folha { padding-inline: 18px; }
   .etapas { font-size: .875rem; }
   .contato { flex-direction: column; align-items: start; gap: 0; }
