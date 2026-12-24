@@ -136,7 +136,7 @@ h2 { font-size: clamp(2.9rem, 6.6vw, 5.75rem); font-weight: 800; line-height: .9
 /* Pikles */
 .pikles { --campo: var(--campo-verde); grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
 .pikles .texto { order: 2; }
-.mensagem { width: min(100%, 400px); padding: 14px 18px; border-radius: 4px 20px 20px 20px; background: #d8f5c9; color: #14281b; }
+.mensagem { width: min(100%, 440px); padding: 14px 18px; border-radius: 4px 20px 20px 20px; background: #d8f5c9; color: #14281b; }
 .mensagem mark { background: none; color: inherit; box-shadow: inset 0 -.14em 0 #17683a; }
 .folha { width: min(100%, 460px); margin: -6px 0 0 auto; padding: 30px 24px 24px; background: #fff; color: #15161c; transform: rotate(1.2deg); }
 .etapas { display: grid; grid-template-columns: repeat(4, 1fr); font-size: .9375rem; }
